@@ -8,6 +8,7 @@ Persönliche Companion-Seiten für *Baldur's Gate 3* – Checkliste, Build-Wege,
 |---|---|---|
 | Droughnir – Roter Drachenblütiger, Eidbrecher-Paladin | https://simmad20.github.io/bg3-companions/droughnir/ | `droughnir/` |
 | Sylvaran – Druide (Beschwörer & Gestaltwandler) | https://simmad20.github.io/bg3-companions/sylvaran/ | `sylvaran/` |
+| Tenzin – Waldelf, Mönch der offenen Hand 9 / Dieb 3 (Hundert Hände) | https://simmad20.github.io/bg3-companions/tenzin/ | `tenzin/` |
 
 ## Aufbau
 
@@ -16,7 +17,7 @@ Persönliche Companion-Seiten für *Baldur's Gate 3* – Checkliste, Build-Wege,
 - `droughnir/droughnir.png` – Droughnirs Charakterbild.
 - `.nojekyll` – GitHub Pages liefert die Dateien 1:1 aus.
 
-Jede App hat oben links den Button „Übersicht“ zurück zur Startseite. Alle Daten bleiben lokal im Browser; jeder Companion speichert unter eigenen Schlüsseln (`droughnir-bg3-…`, `druid-bg3-…`).
+Jede App hat oben links den Button „Übersicht“ zurück zur Startseite. Alle Daten bleiben lokal im Browser; jeder Companion speichert unter eigenen Schlüsseln (`droughnir-bg3-…`, `druid-bg3-…`, `tenzin-bg3-…`).
 
 ## Neuer Companion
 
