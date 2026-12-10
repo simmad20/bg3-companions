@@ -10,6 +10,14 @@ Persönliche Companion-Seiten für *Baldur's Gate 3* – Checkliste, Build-Wege,
 | Sylvaran – Druide (Beschwörer & Gestaltwandler) | https://simmad20.github.io/bg3-companions/sylvaran/ | `sylvaran/` |
 | Tenzin – Waldelf, Mönch der offenen Hand 9 / Dieb 3 (Hundert Hände) | https://simmad20.github.io/bg3-companions/tenzin/ | `tenzin/` |
 
+## Party: Allein oder Mehrspieler
+
+Oben in jeder App wählst du über „Allein“/„Mehrspieler“ die Party:
+
+- **Allein:** drei Begleiter neben deinem Charakter – wählbar aus Schattenherz, Gale, Astarion, Lae'zel, Karlach und Wyll, jeweils mit Level-Guide (Stufe 1–12), Startausrüstung und Ausrüstungsbaum.
+- **Mehrspieler:** ein Begleiter für dich; dein Mitspieler (Name einstellbar, Standard Kirim, zwergischer Berserker-Barbar) und sein Begleiter erscheinen in „Kampf & Team“. In „Ausrüstung“ gibt es für ihn eine eigene Spalte mit Items pro Akt – Konflikte (Items, die ihr beide wollt) sind rot markiert, mit Ausweich-Empfehlung für beide.
+- **Kampf & Team:** Party-Karten mit Rollen und Abdeckung, Zugplan pro Runde (nach Stufenbereich) und Boss-Taktiken pro Akt für genau deine Party.
+
 ## Aufbau
 
 - `index.html` – Startseite: zeigt alle Companions mit Bild, Stufe, Weg und Checklisten-Fortschritt (liest den lokalen Speicher der Apps).
